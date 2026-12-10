@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/banner.webp" width="960" alt="website · Дом для native.">
+  <img src="media/banner.gif" width="920" alt="website · Дом для native.">
 </p>
 
 <h1 align="center">website</h1>
