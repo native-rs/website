@@ -1,9 +1,7 @@
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="media/showcase.webp" type="image/webp">
-    <img src="media/showcase.png" alt="Website — каталог и загрузки" width="1160">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/website-dark.svg">
+  <img src="media/website-light.svg" alt="Website — каталог и загрузки" width="100%">
+</picture>
 
 Одна страница, с которой понятно, что такое native., какая утилита тебе нужна и где взять её текущую версию.
 
