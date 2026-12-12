@@ -1,0 +1,17 @@
+name: Catalogue
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install playwright==1.56.0
+      - run: python3 tests/catalog.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalogue-screens
+          path: previews/
+          if-no-files-found: error
