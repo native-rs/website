@@ -5,7 +5,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.svg"><img src="media/logo-light.svg" width="24" height="24" alt=""></picture> Одна страница, с которой понятно, что такое native., какая утилита тебе нужна и где взять её текущую версию.
 
-В разработке · [Предложить сценарий](https://github.com/native-rs/website/issues/new)
+Пока здесь описание сайта. [Публичные загрузки](https://github.com/native-rs#скачать) доступны в профиле организации. · [Предложить сценарий](https://github.com/native-rs/website/issues/new)
 
 ## Что готовим
 
