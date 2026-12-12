@@ -18,11 +18,15 @@ with sync_playwright() as runtime:
                 "mode => Array.from(document.images).every(i => i.currentSrc.endsWith('-' + mode + '.svg'))",
                 mode,
             )
-            assert page.locator(".install").count() == 2
+            assert page.locator(".install").count() == 10
+            links = page.locator(".install").evaluate_all("els => els.map(a => a.href)")
+            assert len(set(links)) == 10
+            hashes = page.locator(".checksum").evaluate_all("els => els.map(a => a.href)")
+            assert hashes == [url + ".sha256" for url in links]
             assert page.locator(".plans a").count() == 0
             for link in page.locator(".install").all():
                 url = link.get_attribute("href")
-                assert url.startswith("https://github.com/svlktv/") and url.endswith(".exe")
+                assert url.startswith("https://github.com/native-rs/") and url.endswith(".exe")
                 assert link.bounding_box()["height"] >= 40
             page.screenshot(path=output / f"{mode}-{width}.png", full_page=True)
         page.keyboard.press("Tab")

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>native. — утилиты для Windows 11</title>
-  <meta name="description" content="Срез для снимков и записи экрана. Буфер для поиска скопированного текста, файлов и изображений. Установщики для Windows 11 x64.">
+  <meta name="description" content="Hub и девять отдельных утилит native. Установщики для Windows 11 x64.">
   <link rel="stylesheet" href="native-ui.v2.css">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -22,8 +22,21 @@
   </header>
   <main class="wrap">
     <h1 id="downloads">Утилиты для Windows 11</h1>
-    <p class="intro">Каждая программа работает отдельно. Выбери нужную и скачай установщик для x64.</p>
+    <p class="intro">Скачай весь комплект через Hub или выбери отдельное приложение. Все сборки Preview предназначены для Windows 11 x64.</p>
     <section aria-label="Доступные программы">
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/hub-dark.svg"><img src="media/hub-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Hub</h2>
+          <p class="purpose">Каталог native.</p>
+          <p>Установи Hub и выбери нужные программы. Все девять установщиков входят в комплект.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/hub/releases/download/v0.6.0/Hub-Preview-Setup-0.6.0-x64.exe">Скачать Hub <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/hub/releases/tag/v0.6.0" aria-label="Выпуск Hub 0.6.0">Preview · 0.6.0</a>
+          <a class="checksum" href="https://github.com/native-rs/hub/releases/download/v0.6.0/Hub-Preview-Setup-0.6.0-x64.exe.sha256" aria-label="SHA-256 для Hub">SHA-256</a>
+        </div>
+      </article>
       <article>
         <picture><source media="(prefers-color-scheme: dark)" srcset="media/srez-dark.svg"><img src="media/srez-light.svg" width="48" height="48" alt=""></picture>
         <div class="description">
@@ -33,36 +46,123 @@
           <div class="keys" aria-label="Win + Shift + S"><kbd>Win</kbd> <span aria-hidden="true">+</span> <kbd>Shift</kbd> <span aria-hidden="true">+</span> <kbd>S</kbd></div>
         </div>
         <div class="actions">
-          <a class="install" href="https://github.com/svlktv/srez/releases/download/v0.1.11/SrezSetup-0.1.11-x64.exe">Скачать Срез <span aria-hidden="true">↓</span></a>
-          <a href="https://github.com/svlktv/srez/releases" aria-label="Все версии программы Срез">Версии · 0.1.11</a>
+          <a class="install" href="https://github.com/native-rs/srez/releases/download/v0.1.16/Srez-Preview-Setup-0.1.16-x64.exe">Скачать Срез <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/srez/releases/tag/v0.1.16" aria-label="Выпуск Срез 0.1.16">Preview · 0.1.16</a>
+          <a class="checksum" href="https://github.com/native-rs/srez/releases/download/v0.1.16/Srez-Preview-Setup-0.1.16-x64.exe.sha256" aria-label="SHA-256 для Срез">SHA-256</a>
         </div>
       </article>
       <article>
         <picture><source media="(prefers-color-scheme: dark)" srcset="media/clip-dark.svg"><img src="media/clip-light.svg" width="48" height="48" alt=""></picture>
         <div class="description">
-          <h2>Буфер</h2>
+          <h2>Clip</h2>
           <p class="purpose">История буфера обмена</p>
           <p>Найди ссылку, текст, файл или снимок, который копировал раньше. Закрепи частые ответы. История хранится на компьютере.</p>
           <div class="keys" aria-label="Win + V"><kbd>Win</kbd> <span aria-hidden="true">+</span> <kbd>V</kbd></div>
         </div>
         <div class="actions">
-          <a class="install" href="https://github.com/svlktv/buffer/releases/download/v0.6.1/Buffer-Setup-0.6.1.exe">Скачать Буфер <span aria-hidden="true">↓</span></a>
-          <a href="https://github.com/svlktv/buffer/releases" aria-label="Все версии программы Буфер">Версии · 0.6.1</a>
+          <a class="install" href="https://github.com/native-rs/clip/releases/download/v0.9.0/Clip-Preview-Setup-0.9.0-x64.exe">Скачать Clip <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/clip/releases/tag/v0.9.0" aria-label="Выпуск Clip 0.9.0">Preview · 0.9.0</a>
+          <a class="checksum" href="https://github.com/native-rs/clip/releases/download/v0.9.0/Clip-Preview-Setup-0.9.0-x64.exe.sha256" aria-label="SHA-256 для Clip">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/path-dark.svg"><img src="media/path-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Path</h2>
+          <p class="purpose">Проводник</p>
+          <p>Лёгкая версия из комплекта Hub. Просматривай файлы, открывай архивы в Pack и передавай копирование в Flow.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/path/releases/download/v0.3.5/Path-Preview-Setup-0.3.5-x64.exe">Скачать Path <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/path/releases/tag/v0.3.5" aria-label="Выпуск Path 0.3.5">Preview · 0.3.5</a>
+          <a class="checksum" href="https://github.com/native-rs/path/releases/download/v0.3.5/Path-Preview-Setup-0.3.5-x64.exe.sha256" aria-label="SHA-256 для Path">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/flow-dark.svg"><img src="media/flow-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Flow</h2>
+          <p class="purpose">Очередь передачи файлов</p>
+          <p>Приостанови копирование, продолжи позже и проверь результат по SHA-256.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/flow/releases/download/v0.3.0/Flow-Preview-Setup-0.3.0-x64.exe">Скачать Flow <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/flow/releases/tag/v0.3.0" aria-label="Выпуск Flow 0.3.0">Preview · 0.3.0</a>
+          <a class="checksum" href="https://github.com/native-rs/flow/releases/download/v0.3.0/Flow-Preview-Setup-0.3.0-x64.exe.sha256" aria-label="SHA-256 для Flow">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/pack-dark.svg"><img src="media/pack-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Pack</h2>
+          <p class="purpose">Архиватор</p>
+          <p>Загляни внутрь ZIP, 7z, RAR или TAR. Выбери файлы и папки для нового архива.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/pack/releases/download/v0.3.0/Pack-Preview-Setup-0.3.0-x64.exe">Скачать Pack <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/pack/releases/tag/v0.3.0" aria-label="Выпуск Pack 0.3.0">Preview · 0.3.0</a>
+          <a class="checksum" href="https://github.com/native-rs/pack/releases/download/v0.3.0/Pack-Preview-Setup-0.3.0-x64.exe.sha256" aria-label="SHA-256 для Pack">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/run-dark.svg"><img src="media/run-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Run</h2>
+          <p class="purpose">Поиск приложений и команд</p>
+          <p>Начни вводить название программы или действия. Выбери результат стрелками и нажми Enter.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/run/releases/download/v0.2.0/Run-Preview-Setup-0.2.0-x64.exe">Скачать Run <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/run/releases/tag/v0.2.0" aria-label="Выпуск Run 0.2.0">Preview · 0.2.0</a>
+          <a class="checksum" href="https://github.com/native-rs/run/releases/download/v0.2.0/Run-Preview-Setup-0.2.0-x64.exe.sha256" aria-label="SHA-256 для Run">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/path-dark.svg"><img src="media/path-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Peek</h2>
+          <p class="purpose">Быстрый просмотр</p>
+          <p>Посмотри текст или изображение, не открывая редактор.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/path/releases/download/v0.3.5/Peek-Preview-Setup-0.1.0-x64.exe">Скачать Peek <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/path/releases/tag/v0.3.5" aria-label="Выпуск Peek 0.1.0">Preview · 0.1.0</a>
+          <a class="checksum" href="https://github.com/native-rs/path/releases/download/v0.3.5/Peek-Preview-Setup-0.1.0-x64.exe.sha256" aria-label="SHA-256 для Peek">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/path-dark.svg"><img src="media/path-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Find</h2>
+          <p class="purpose">Поиск по имени</p>
+          <p>Найди файлы по части названия в выбранной папке и её подпапках.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/path/releases/download/v0.3.5/Find-Preview-Setup-0.1.0-x64.exe">Скачать Find <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/path/releases/tag/v0.3.5" aria-label="Выпуск Find 0.1.0">Preview · 0.1.0</a>
+          <a class="checksum" href="https://github.com/native-rs/path/releases/download/v0.3.5/Find-Preview-Setup-0.1.0-x64.exe.sha256" aria-label="SHA-256 для Find">SHA-256</a>
+        </div>
+      </article>
+      <article>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="media/path-dark.svg"><img src="media/path-light.svg" width="48" height="48" alt=""></picture>
+        <div class="description">
+          <h2>Disk</h2>
+          <p class="purpose">Место на диске</p>
+          <p>Посмотри, какие файлы и папки занимают больше всего места.</p>
+        </div>
+        <div class="actions">
+          <a class="install" href="https://github.com/native-rs/path/releases/download/v0.3.5/Disk-Preview-Setup-0.1.0-x64.exe">Скачать Disk <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/native-rs/path/releases/tag/v0.3.5" aria-label="Выпуск Disk 0.1.0">Preview · 0.1.0</a>
+          <a class="checksum" href="https://github.com/native-rs/path/releases/download/v0.3.5/Disk-Preview-Setup-0.1.0-x64.exe.sha256" aria-label="SHA-256 для Disk">SHA-256</a>
         </div>
       </article>
     </section>
     <section class="plans" aria-labelledby="plans">
       <h2 id="plans">В работе</h2>
-      <p>Публичных установщиков пока нет.</p>
+      <p>Для этих двух программ установщиков пока нет.</p>
       <ul>
-        <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/path-dark.svg"><img src="media/path-light.svg" width="48" height="48" alt=""></picture><strong>Path</strong><span>Работа с файлами во вкладках</span></li>
-        <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/pack-dark.svg"><img src="media/pack-light.svg" width="48" height="48" alt=""></picture><strong>Pack</strong><span>Просмотр, создание и распаковка ZIP</span></li>
-        <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/clip-dark.svg"><img src="media/clip-light.svg" width="48" height="48" alt=""></picture><strong>Clip</strong><span>Следующая версия Буфера</span></li>
-        <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/flow-dark.svg"><img src="media/flow-light.svg" width="48" height="48" alt=""></picture><strong>Flow</strong><span>Копирование и перенос файлов</span></li>
-        <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/run-dark.svg"><img src="media/run-light.svg" width="48" height="48" alt=""></picture><strong>Run</strong><span>Поиск программ и команд</span></li>
         <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/shift-dark.svg"><img src="media/shift-light.svg" width="48" height="48" alt=""></picture><strong>Shift</strong><span>Раскладка окон</span></li>
         <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/ctrl-dark.svg"><img src="media/ctrl-light.svg" width="48" height="48" alt=""></picture><strong>Ctrl</strong><span>Звук, яркость и сеть</span></li>
-        <li><picture><source media="(prefers-color-scheme: dark)" srcset="media/hub-dark.svg"><img src="media/hub-light.svg" width="48" height="48" alt=""></picture><strong>Hub</strong><span>Установка и обновление утилит</span></li>
       </ul>
     </section>
   </main>
