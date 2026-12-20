@@ -18,16 +18,38 @@ with sync_playwright() as runtime:
                 "mode => Array.from(document.images).every(i => i.currentSrc.endsWith('-' + mode + '.svg'))",
                 mode,
             )
-            assert page.locator(".install").count() == 10
-            links = page.locator(".install").evaluate_all("els => els.map(a => a.href)")
-            assert len(set(links)) == 10
-            hashes = page.locator(".checksum").evaluate_all("els => els.map(a => a.href)")
-            assert hashes == [url + ".sha256" for url in links]
+            repos = {"Hub": "hub", "Срез": "srez", "Clip": "clip", "Path": "path",
+                     "Flow": "flow", "Pack": "pack", "Run": "run", "Shell": "shell",
+                     "Peek": "path", "Find": "path", "Disk": "path"}
+            rows = page.locator("article")
+            names = rows.locator("h2").all_text_contents()
+            assert sorted(names) == sorted(repos)
+            snapshots = set()
+            companions = {"Peek", "Find", "Disk"}
+            companion_tags = set()
+            for row, name in zip(rows.all(), names):
+                root_url = "https://github.com/native-rs/" + repos[name] + "/releases/"
+                release = row.locator("a.install")
+                url = release.get_attribute("href")
+                asset = row.locator("a.snapshot")
+                direct = asset.get_attribute("href")
+                digest = row.locator("a.checksum").get_attribute("href")
+                assert direct.startswith(root_url + "download/") and direct.endswith(".exe")
+                tag, filename = direct.removeprefix(root_url + "download/").split("/")
+                assert filename.startswith((name if name != "Срез" else "Srez"))
+                if name in companions:
+                    assert tag.startswith("light-v") and url == root_url + "tag/" + tag
+                    companion_tags.add(tag)
+                else:
+                    assert tag.startswith("v") and url == root_url + "latest"
+                assert digest == (direct.rsplit("/", 1)[0] + "/SHA256SUMS.txt"
+                                  if name == "Shell" else direct + ".sha256")
+                assert asset.inner_text().split()[1] in filename
+                assert release.bounding_box()["height"] >= 40
+                snapshots.add(direct)
+            assert len(snapshots) == len(repos)
+            assert len(companion_tags) == 1
             assert page.locator(".plans a").count() == 0
-            for link in page.locator(".install").all():
-                url = link.get_attribute("href")
-                assert url.startswith("https://github.com/native-rs/") and url.endswith(".exe")
-                assert link.bounding_box()["height"] >= 40
             page.screenshot(path=output / f"{mode}-{width}.png", full_page=True)
         page.keyboard.press("Tab")
         assert page.locator("a:focus").get_attribute("href") == "#downloads"
